@@ -1,3 +1,6 @@
 [submodule "open-scores"]
 	path = open-scores
 	url = git://github.com/horndude77/open-scores.git
+[submodule "sheetmusic"]
+	path = sheetmusic
+	url = git://github.com/hinrik/sheetmusic.git
