@@ -4,3 +4,6 @@
 [submodule "sheetmusic"]
 	path = sheetmusic
 	url = git://github.com/hinrik/sheetmusic.git
+[submodule "lilypond"]
+	path = lilypond
+	url = git://git.sv.gnu.org/lilypond.git
