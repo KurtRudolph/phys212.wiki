@@ -7,3 +7,4 @@
   * prelab02
   * hw5
   * hw6
+  * Print up equations sheet
