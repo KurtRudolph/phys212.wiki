@@ -1,13 +1,12 @@
 # Thoughts
 
-I'm sitting in this stupid probability class going
-through material that is just trivial in some regards
-and very difficult in others.
+I just wrote John Chen pertaining to updates on
+the market assessment for pezzo.me, I didn't send the email
+as he project the delivery of the assessment for today, I believe
+later this afternoon I will send the message.
 
-Were going through conditional probability and I do
-not understand why we go through so many real world
-examples.  Things should be completely abstracted
-to how we compute them.  It is such a wast of time
-to contemplate anything beyond the computations 
-unless you are actually applying it to something in
-the real world for an end user application.
+John I do not know how to think about anymore.  He sort of 
+rubbed me the wrong way when we were discussing RudyIndustries
+working with CNORA and during a meeting where we discussed the
+pezzo.me.
+
