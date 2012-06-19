@@ -13,4 +13,5 @@
 
 * Checkout
   * terminal based email clients
-  * Look into the firefox version of vimium agin
+    * there is an interesting looking one called [mutt](http://www.mutt.org/)
+  * Look into the firefox version of vimium again
